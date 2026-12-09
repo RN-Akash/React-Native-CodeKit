@@ -1,0 +1,1 @@
+{ "extends": "../tsconfig.json", "compilerOptions": { "paths": { "react-native-codekit": ["../src/index.ts"], "react-native-codekit/share": ["../src/share/index.ts"] } }, "include": ["."] }
